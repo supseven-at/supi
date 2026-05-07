@@ -50,7 +50,8 @@ class SettingsProcessor implements DataProcessorInterface
                 $elements['spotify'],
                 $elements['meta'],
                 $elements['youtube'],
-                $elements['button']
+                $elements['button'],
+                $elements['breakpoints']
             );
         }
 
