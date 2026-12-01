@@ -68,6 +68,12 @@
    <trans-unit id="tt_content.tx_supi_embed.title" resname="tt_content.tx_supi_embed.title">
     <source>Embedded Page</source>
    </trans-unit>
+   <trans-unit id="tt_content.tx_supi_meta.description">
+    <source>Embed Instagram Posts</source>
+   </trans-unit>
+   <trans-unit id="tt_content.tx_supi_meta.title">
+    <source>Meta: Instagram Posts</source>
+   </trans-unit>
    <trans-unit id="tt_content.tx_supi_spotify.description" resname="tt_content.tx_supi_spotify.description">
     <source>Embedded Spotify playlist player</source>
    </trans-unit>

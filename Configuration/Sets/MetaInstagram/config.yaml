@@ -1,0 +1,4 @@
+name: supseven/supi-meta-instagram
+label: EXT:supi setup for Meta - Instagram
+dependencies:
+  - supseven/supi-media
